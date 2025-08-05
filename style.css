@@ -1,0 +1,203 @@
+body {
+    font-family: 'Yu Mincho', 'Hiragino Mincho ProN', 'MS Mincho', serif;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 1.8em; /* Adjust as needed */
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#month-year {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.day {
+    padding: 15px;
+    text-align: center;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    min-height: 100px;
+}
+
+.day.header {
+    font-weight: bold;
+    background-color: #eee;
+}
+
+.event {
+    font-family: sans-serif;
+    font-size: 0.8em;
+    padding: 5px;
+    margin-top: 5px;
+    background-color: #ffc107;
+    color: #333;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.event:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#event-form {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+#event-form h3 {
+    margin-top: 0;
+}
+
+#event-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+#event-form label {
+    margin-top: 10px;
+}
+
+#event-form input,
+#event-form button,
+#event-form select,
+#event-form textarea {
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+#event-form button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#event-form button:hover {
+    background-color: #45a049;
+}
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; 
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; 
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; 
+    max-width: 500px;
+    position: relative;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-actions {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.modal-actions button {
+    padding: 8px 15px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#edit-event {
+    background-color: #007bff;
+    color: white;
+}
+
+#edit-event:hover {
+    background-color: #0056b3;
+}
+
+#delete-event {
+    background-color: #dc3545;
+    color: white;
+}
+
+#delete-event:hover {
+    background-color: #c82333;
+}
+
+/* Category Colors */
+.category-color-1 {
+    background-color: #FFFACD; /* Light Yellow */
+}
+
+.category-color-2 {
+    background-color: #FFB6C1; /* Light Red */
+}
+
+.category-color-3 {
+    background-color: #ADD8E6; /* Light Blue */
+}
+
+.category-color-4 {
+    background-color: #90EE90; /* Light Green */
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>セツナのスパイスカレー イベントスケジュール</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>セツナのスパイスカレー イベントスケジュール</h1>
+        <div class="calendar-header">
+            <button id="prev-month">前月</button>
+            <h2 id="month-year"></h2>
+            <button id="next-month">次月</button>
+        </div>
+        <div id="calendar"></div>
+
+        <div id="event-form">
+            <h3>イベントを追加</h3>
+            <form>
+                <label for="event-date">日付:</label>
+                <input type="date" id="event-date" required>
+                <label for="event-title">タイトル:</label>
+                <input type="text" id="event-title" required>
+                <label for="event-location">場所:</label>
+                <input type="text" id="event-location">
+                <label for="event-time">時間:</label>
+                <input type="time" id="event-time">
+                <label for="event-time">時間:</label>
+                <input type="time" id="event-time">
+                <label for="event-link">リンクURL:</label>
+                <input type="url" id="event-link" placeholder="https://example.com">
+                <label for="event-category">カテゴリー:</label>
+                <select id="event-category">
+                    <option value="1">カテゴリー1</option>
+                    <option value="2">カテゴリー2</option>
+                    <option value="3">カテゴリー3</option>
+                    <option value="4">カテゴリー4</option>
+                </select>
+                <label for="event-description">イベント内容:</label>
+                <textarea id="event-description"></textarea>
+                <button type="submit">追加</button>
+            </form>
+        </div>
+
+        <div id="event-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <h2 id="modal-title"></h2>
+                <p id="modal-date"></p>
+                <p id="modal-location"></p>
+                <p id="modal-time"></p>
+                <p id="modal-description"></p>
+                <a id="modal-link-button" href="#" target="_blank" class="button" style="display: none;">詳しくはこちら→</a>
+                <div class="modal-actions">
+                    <button id="edit-event">編集</button>
+                    <button id="delete-event">削除</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
